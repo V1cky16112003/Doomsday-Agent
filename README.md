@@ -19,3 +19,8 @@ set NTFY_TOPIC=pick-a-long-random-name
 node agent\local_run.js
 ```
 Install the **ntfy** app on your phone and subscribe to the same topic name to get alerts.
+
+## Test run (any other movie; stops at login/payment, don't pay)
+```
+node agent\local_run.js --test https://www.district.in/movies/train-movie-tickets-in-chennai-MV168832
+```

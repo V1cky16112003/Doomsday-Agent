@@ -19,6 +19,8 @@ async function grab(p,theatre,time){ // p is on the movie page (English)
  const card=p.locator('li,div').filter({hasText:theatre.slice(0,25)}).filter({hasText:time}).last();
  await card.getByText(time,{exact:true}).first().click();
  await p.waitForSelector('[aria-label*="seat, class"]',{timeout:30000,state:'attached'});
+ return pickSeats(p);}
+async function pickSeats(p){
  const labels=await p.$$eval('[aria-label*="seat, class"]',els=>els.map(e=>e.getAttribute('aria-label')));
  const rows={};labels.filter(l=>/^available/i.test(l)).forEach(l=>{const m=l.match(/row (\w+), column (\d+)/);(rows[m[1]]=rows[m[1]]||[]).push({l,col:+m[2]})});
  let pick=null;for(const r of Object.keys(rows).reverse()){const s=rows[r].sort((a,b)=>a.col-b.col);
@@ -31,9 +33,9 @@ async function grab(p,theatre,time){ // p is on the movie page (English)
  const p=ctx.pages()[0]||await ctx.newPage();const a=process.argv;
  if(a.includes('--login')){await p.goto('https://www.district.in/movies/');console.log('Log in to District in the Chrome window, then close it.');return;}
  if(a.includes('--test')){await p.goto(a[a.indexOf('--test')+1]);await sleep(5000);await english(p);
-  const t=p.getByText(/^\d\d:\d\d [AP]M$/);await t.nth(2).click();await p.waitForSelector('[aria-label*="seat, class"]',{state:'attached'});
-  await notify('Test','seat map open - picking seats');
-  const labels=await p.$$eval('[aria-label^="available"]',els=>els.slice(0,0));console.log('Test: pick seats manually check, or rerun grab logic');return;}
+  const t=p.getByText(/^\d\d:\d\d [AP]M$/);await t.nth(2).click();
+  await p.waitForSelector('[aria-label*="seat, class"]',{timeout:30000,state:'attached'});
+  const r=await pickSeats(p);await notify('TEST run',r+' - check the Chrome window (do NOT pay)');return;}
  let base=fs.existsSync(STATE)?JSON.parse(fs.readFileSync(STATE)):null;await notify('Doomsday agent','started on your PC');
  for(;;){try{await p.goto(URL,{timeout:45000});await sleep(4000);await english(p);
   const cur=parse((await p.innerText('body')).replace(/\s+/g,' '));if(cur.length<5)throw new Error('parse '+cur.length);
