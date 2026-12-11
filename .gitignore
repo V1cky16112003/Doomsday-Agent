@@ -1,2 +1,6 @@
 __pycache__/
 agent/.browser-profile/
+chrome-profile/
+node_modules/
+iv_state.json
+package*.json

@@ -1,11 +1,21 @@
-# Doomsday Agent
-Watches BookMyShow, District and theatre social accounts for Avengers: Doomsday Infinity Vision bookings (Chennai, 17 Dec special show). Alerts your phone and tries to carry 8 seats to the payment page, where you pay.
+# Doomsday Agent (run on your PC)
+Watches District for new **English, Infinity Vision** Avengers: Doomsday shows at **12 AM-6:59 AM** on 17 Dec in Chennai.
+When one appears it alerts your phone, opens it in your Chrome, picks **8 adjacent seats**, clicks Proceed and stops at payment. You pay.
 
-**Run on your own computer.** Cloud sandboxes can't reach these sites.
+## Setup (Windows, once)
+Needs Node.js 18+ and Google Chrome.
+```
+cd /d "G:\Claude Code terminal"
+git clone -b claude/affectionate-tesla-hgxazg https://github.com/V1cky16112003/Doomsday-Agent.git "Doomsday Agent"
+cd "Doomsday Agent"
+npm init -y && npm i playwright
+node agent\local_run.js --login
+```
+Log in to District in the Chrome window that opens, then close it.
 
+## Run (leave it running; PC must stay awake, sleep off)
 ```
-cd agent && pip install -r requirements.txt && python -m playwright install chromium
-python agent.py --login     # one-time: log in to BMS, District, X, Instagram in the opened window
-python agent.py             # leave running; keep the laptop awake and plugged in
+set NTFY_TOPIC=pick-a-long-random-name
+node agent\local_run.js
 ```
-Edit `agent/config.yaml` first: theatre list, movie URLs once live, ntfy topic, optional Twilio call.
+Install the **ntfy** app on your phone and subscribe to the same topic name to get alerts.
