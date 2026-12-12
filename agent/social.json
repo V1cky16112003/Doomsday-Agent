@@ -1,25 +1,6 @@
 {
-  "_note": "Handles are best guesses (unverified): fix any the log reports as 'nothing read'.",
-  "x": [
-    "agscinemas",
-    "SangamCinemas",
-    "kamalacinemas",
-    "EgaCinemas",
-    "PVRCinemas_IN",
-    "INOXMovies",
-    "districtupdates",
-    "Casino_Cinemas"
-  ],
-  "instagram": [
-    "agscinemas",
-    "sangamcinemas",
-    "kamala_cinemas",
-    "egacinemas",
-    "sevenscreenscinemas",
-    "pvrcinemas_official",
-    "districtupdates"
-  ],
-  "watch_theatres": [
-    "PVR XB Mall, Velachery (new, not on District yet)"
-  ]
+  "_note": "User's list (12 Dec 2026). Check ONLY these X pages, every 15 min; add nothing else until the user says so.",
+  "every_minutes": 15,
+  "x": ["EGACinemas", "kamala_cinemas", "XBMall", "agscinemas", "rakkicinemas", "VettriTheatres", "7screenscinemas"],
+  "instagram": []
 }

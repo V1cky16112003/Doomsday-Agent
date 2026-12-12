@@ -4,5 +4,5 @@ cd /d "%~dp0"
 :loop
 node local_run.js >> run.log 2>&1
 if exist booked.flag exit /b
-timeout /t 60 /nobreak >nul
+"%SystemRoot%\System32\timeout.exe" /t 60 /nobreak >nul
 goto loop
