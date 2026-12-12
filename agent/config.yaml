@@ -19,7 +19,7 @@ theatres:
     instagram: ""
 
 notify:
-  ntfy_topic: ""          # install ntfy app on phone, subscribe to a long random topic name
+  ntfy_topic: "doomsday-b54c43cdeeeb"          # install ntfy app on phone, subscribe to a long random topic name
   twilio_sid: ""          # optional phone call
   twilio_token: ""
   twilio_from: ""

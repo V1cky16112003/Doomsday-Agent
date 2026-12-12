@@ -1,6 +1,6 @@
 # Doomsday Agent (run on your PC)
 Watches District for new **English, Infinity Vision** Avengers: Doomsday shows at **12 AM-6:59 AM** on 17 Dec in Chennai.
-When one appears it alerts your phone, opens it in your Chrome, picks **8 adjacent seats**, clicks Proceed and stops at payment. You pay.
+When one appears it alerts your phone, opens it in your Chrome, picks **8 seats split across two nearby rows** (4+4, else 5+3 or 6+2; back rows first), accepts the theatre terms, skips food and stops at payment. You pay.
 
 ## Setup (Windows, once)
 Needs Node.js 18+ and Google Chrome.
@@ -24,3 +24,4 @@ Install the **ntfy** app on your phone and subscribe to the same topic name to g
 ```
 node agent\local_run.js --test https://www.district.in/movies/train-movie-tickets-in-chennai-MV168832
 ```
+Add a theatre and time to test one exact show: `--test <url> "Vettri Theatres RGB Laser" "10:50 PM"` (`set SEATS=6` first to try a different number of seats)

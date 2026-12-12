@@ -21,7 +21,7 @@ async function englishPage(p){await p.goto(URL,{timeout:45000});await p.waitForT
   if(cur.length<5) throw new Error('parse looks broken: '+cur.length);
   if(!base){base=cur;fs.writeFileSync(STATE,JSON.stringify(cur));console.log('baseline',cur.length,'early:',cur.filter(k=>early(k.split(' @ ')[1])).join('; '));}
   const fresh=cur.filter(k=>!base.includes(k)&&early(k.split(' @ ')[1]));
-  if(fresh.length){fs.writeFileSync(STATE,JSON.stringify(cur));console.log('NEW EARLY IV ENGLISH SHOWS:',fresh.join('; '));await b.close();process.exit(0);}
+  if(fresh.length){fs.writeFileSync(STATE,JSON.stringify(cur));console.log('NEW EARLY IV ENGLISH SHOWS:',fresh.join('; '));await fetch('https://ntfy.sh/'+(process.env.NTFY_TOPIC||'doomsday-b54c43cdeeeb'),{method:'POST',headers:{Title:'NEW early IV Doomsday show',Priority:'urgent',Click:URL},body:fresh.join('; ')}).catch(e=>console.log('ntfy failed',e.message));await b.close();process.exit(0);}
   console.log(new Date().toISOString(),'ok',cur.length,'IV shows, no new early show');
  }catch(e){console.log('err',e.message.slice(0,120));}
  await new Promise(r=>setTimeout(r,60000));}})();

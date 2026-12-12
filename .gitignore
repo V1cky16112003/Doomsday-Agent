@@ -4,3 +4,9 @@ chrome-profile/
 node_modules/
 iv_state.json
 package*.json
+agent/secrets.json
+agent/attempted.json
+agent/*.log
+chrome-profile/
+agent/social_seen.json
+agent/booked.flag
