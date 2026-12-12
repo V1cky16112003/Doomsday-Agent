@@ -1,0 +1,25 @@
+{
+  "_note": "Handles are best guesses (unverified): fix any the log reports as 'nothing read'.",
+  "x": [
+    "agscinemas",
+    "SangamCinemas",
+    "kamalacinemas",
+    "EgaCinemas",
+    "PVRCinemas_IN",
+    "INOXMovies",
+    "districtupdates",
+    "Casino_Cinemas"
+  ],
+  "instagram": [
+    "agscinemas",
+    "sangamcinemas",
+    "kamala_cinemas",
+    "egacinemas",
+    "sevenscreenscinemas",
+    "pvrcinemas_official",
+    "districtupdates"
+  ],
+  "watch_theatres": [
+    "PVR XB Mall, Velachery (new, not on District yet)"
+  ]
+}

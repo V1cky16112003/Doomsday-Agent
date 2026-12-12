@@ -1,0 +1,26 @@
+# Edit before running. Nothing here is verified live (the build sandbox could not reach these sites).
+city: chennai
+movie_keywords: ["avengers", "doomsday"]
+format_keywords: ["infinity vision", "infinity"]   # showtime/format label must contain one of these
+show_date: "2026-12-17"
+target_times: ["12:00 AM", "00:00"]               # special show; leave [] to accept any time
+seats: 8
+poll_seconds: 20                                    # booking pages; keep >=15 to avoid rate-limit/ban
+social_poll_seconds: 120
+
+# URLs: paste the movie page once it exists; the agent also searches the city listing.
+bookmyshow_urls: []      # e.g. https://in.bookmyshow.com/movies/chennai/avengers-doomsday/ET00xxxxx
+district_urls: []
+
+# Theatres with Infinity Vision screens. Fill in / confirm -- I could not verify this list.
+theatres:
+  - name: "FILL ME"
+    x_handle: ""
+    instagram: ""
+
+notify:
+  ntfy_topic: "doomsday-b54c43cdeeeb"          # install ntfy app on phone, subscribe to a long random topic name
+  twilio_sid: ""          # optional phone call
+  twilio_token: ""
+  twilio_from: ""
+  call_to: ""             # your number, +91...
