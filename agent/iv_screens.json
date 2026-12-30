@@ -1,0 +1,77 @@
+[
+ {
+  "theatre": "Kamala Cinemas 4K RGB Laser Dolby, Vadapalani, Chennai",
+  "screen": "SCREEN1",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "Seven Screen's Cinemas, Kilambakkam, Chennai",
+  "screen": "ATMOS",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "AGS Cinemas, Maduravoyal, Chennai",
+  "screen": "4K DOLBY 7.1",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "AGS Cinemas, Maduravoyal, Chennai",
+  "screen": "ATMOS 4K DOLBY",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "PVR Aerohub, Chennai (Audi 3-All New 3D Projection)",
+  "screen": "MS INFINITY VISION 3D",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "INOX Phoenix Market City (formerly Jazz Cinemas), Velachery, Chennai",
+  "screen": "MS INFINITY VISION 3D",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "PVR Palazzo, The Nexus Vijaya Mall, Chennai",
+  "screen": "MS INFINITY VISION 3D",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "Sangam Cinemas (4K RGB Laser Dolby Atmos 64CH | Couple Sofa), Kilpauk, Chennai",
+  "screen": "SANGAM 4K",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "EGA Cinemas (PURE 4K RGB LASER | Dolby Audio | Couple Sofa), Kilpauk, Chennai",
+  "screen": "EGA",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "AGS Cinemas, Villivakkam, Chennai",
+  "screen": "ATMOS 4K DOLBY",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "AGS Cinemas OMR, Navlur, Chennai",
+  "screen": "4K DOLBY ATMOS",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "PVR VR Mall, Anna Nagar, Chennai",
+  "screen": "PXL",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "INOX The Marina Mall OMR, Egatoor, Chennai",
+  "screen": "BIGPIX",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "PVR Sathyam, Royapettah, Chennai",
+  "screen": "MS INFINITY VISION 3D",
+  "seen": "2026-12-12"
+ },
+ {
+  "theatre": "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai",
+  "screen": "MS INFINITY VISION 3D",
+  "seen": "2026-12-12"
+ }
+]
